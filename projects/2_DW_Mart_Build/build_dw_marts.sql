@@ -6,3 +6,17 @@
 
 -- 2 load data into tables
 .read 02_load_schema_dw.sql
+
+-- 3 make flat_mart schema and table
+.read 03_create_flat_mart.sql
+
+-- 4 
+
+
+-- 5
+
+
+-- 6
+
+
+
