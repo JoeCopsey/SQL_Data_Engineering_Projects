@@ -243,4 +243,3 @@ join company_mart.dim_company as dc
 order by fact.postings_count desc, fact.median_salary_year desc
 limit 10;
 
-select * from company_mart.dim_job_title;
