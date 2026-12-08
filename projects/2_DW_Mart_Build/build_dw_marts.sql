@@ -13,10 +13,10 @@
 -- 4  create skills demand mart
 .read 04_create_skills_mart.sql
 
--- 5
+-- 5 build priority roles and priority jobs snapshot
+.read 05_create_priority_mart.sql
 
-
--- 6
-
+-- 6 update priority roles and merge with snapshot
+.read 06_update_priority_mart.sql
 
 
