@@ -19,4 +19,6 @@
 -- 6 update priority roles and merge with snapshot
 .read 06_update_priority_mart.sql
 
-
+-- 7 (bonus) build company mart 
+.read 07a_create_company_mart.sql
+.read 07b_load_company_mart.sql
