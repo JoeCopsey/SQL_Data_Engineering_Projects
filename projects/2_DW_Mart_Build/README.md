@@ -76,7 +76,7 @@ Priority role tracking with incremental updating capabilities using `MERGE` oper
 
 ### Company Mart (Extension)
 
-Company hiring trends by role, location and month. I completed this supplementary part of the course - only referencing Luke's example script once or twice. The resulting scripts are far faster than his, by implementation of CTEs to assign a `PRIMARY KEY`. 
+Company hiring trends by role, location and month. I completed this supplementary part of the course - only referencing Luke's example script once or twice. The resulting scripts are far faster than his, by implementation of CTEs and window functions to assign a `PRIMARY KEY` instead of inequality self-joins. 
 
 ![Company Mart Schema](../../projects/images/2_7_Company_Mart.png)  
 
