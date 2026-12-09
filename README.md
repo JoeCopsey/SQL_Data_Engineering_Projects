@@ -13,7 +13,7 @@ SQL driven analysis of data engineer job trends using advanced querying techniqu
 
 --------------------------------
 
-### 2. [DW_Mart_Build](projects/2_DW_Mart_build/) - Data Pipeline Data Warehouse & Marts
+### 2. [DW_Mart_Build](projects/2_DW_Mart_Build/) - Data Pipeline Data Warehouse & Marts
 
 ![Project 2 Overview](projects/images/2_1_Project2_Data_Pipeline.png)
 End-to-end ETL pipeline transforming .CSV files into a star schema warehouse and analytical data marts.
