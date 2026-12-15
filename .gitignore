@@ -1,4 +1,5 @@
 # 🗄️ Local databases
+*.csv
 *.duckdb
 *.duckdb.wal
 *.sqlite
